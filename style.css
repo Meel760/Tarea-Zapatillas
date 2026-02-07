@@ -1,0 +1,172 @@
+:root{
+  --vr-black: #0f0f0f;
+  --vr-gold: #d4af37;
+  --vr-red:  #b11226;
+}
+body{
+  background-color: #e7e7e6; /* gris claro */
+}
+
+.hero-section{
+  background: linear-gradient(
+    135deg,
+    #f5c842,   /* amarillo dorado */
+    #f9d976
+  );
+}
+
+/* ====== SOLO TABS (BOTONES) MÁS CUADRADITOS ====== */
+#catalogTabs{
+  padding: .35rem;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,.10);
+  border-radius: 10px;      /* antes 18px */
+  box-shadow: 0 8px 18px rgba(0,0,0,.06);
+}
+
+#catalogTabs .nav-link{
+  border-radius: 8px;       /* antes 14px */
+  padding: .55rem 1rem;     /* un poco menos alto */
+  font-weight: 700;
+}
+
+/* Activo: negro + dorado */
+#catalogTabs .nav-link.active{
+  background: #0f0f0f;
+  color: #d4af37;
+}
+
+/* Tabs del catálogo */
+.nav-pills{
+  background: #fff;
+  border-radius: 16px;
+  padding: 8px;
+}
+
+/* Tabs normales */
+.nav-pills .nav-link{
+  color: #000;
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 10px 20px;
+}
+
+/* TAB ACTIVO (Running, Lifestyle, Edición Especial, etc.) */
+.nav-pills .nav-link.active{
+  background-color: var(--vr-black); /* fondo negro */
+  color: var(--vr-gold);            /* texto amarillo */
+}
+#tab-running h2,
+#tab-entrenamiento h2,
+#tab-lifestyle h2,
+#edicion-especial h2{
+  color: var(--vr-gold);
+}
+.section-title{
+  color: var(--vr-gold);
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+
+/* NAV */
+.navbar{ background:#fff; }
+.navbar-brand{ color: var(--vr-black); }
+.navbar-brand:hover{ color: var(--vr-gold); }
+
+.nav-link{ color:#444; }
+.nav-link:hover{ color: var(--vr-gold); }
+
+/* BOTONES */
+.btn-dark{
+  background: var(--vr-black);
+  border-color: var(--vr-black);
+}
+.btn-dark:hover{
+  background: var(--vr-gold);
+  border-color: var(--vr-gold);
+  color:#000;
+}
+
+.btn-primary{
+  background: var(--vr-red);
+  border-color: var(--vr-red);
+}
+.btn-primary:hover{
+  background: var(--vr-gold);
+  border-color: var(--vr-gold);
+  color:#000;
+}
+
+/* TABS */
+.nav-pills .nav-link{ color: var(--vr-black); }
+.nav-pills .nav-link.active{
+  background: var(--vr-black);
+  color: var(--vr-gold);
+}
+
+/* CARDS */
+.product-card{
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #eee;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.product-card:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,.18);
+}
+
+/* EDICIÓN ESPECIAL */
+#edicion-especial h3{ color: var(--vr-gold); }
+#edicion-especial .badge{
+  background: var(--vr-gold) !important;
+  color:#000 !important;
+}
+
+/* TESTIMONIO */
+.testimonial-section{
+  color:#fff;
+  background-image:
+    linear-gradient(120deg, rgba(0,0,0,.85), rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+}
+.glass{
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.2);
+}
+
+#testimonioCarousel .carousel-control-prev,
+#testimonioCarousel .carousel-control-next{
+  width: 8%;
+}
+
+#testimonioCarousel .carousel-indicators [data-bs-target]{
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+
+/* BOTÓN VER TESTIMONIO */
+.btn-outline-dark,
+.btn-testimonio{
+  background-color: #0f0f0f;
+  color: #fff;
+  border: 1px solid #0f0f0f;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.btn-outline-dark:hover,
+.btn-testimonio:hover{
+  background-color: #d4af37; /* dorado */
+  border-color: #d4af37;
+  color: #000;
+}
+#testimonio .glass {
+  backdrop-filter: blur(6px);
+}
+

@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velocity Run | Landing page</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+ <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Velocity Run</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#catalogo">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonio">Testimonio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#comunidad">Comunidad</a></li>
+        </ul>
+        <a class="btn btn-dark ms-lg-3" href="#catalogo">Comprar</a>
+      </div>
+    </div>
+  </nav>
+
+<header class="hero-section py-4">
+
+    <div class="container">
+      <div class="row g-4 align-items-center">
+
+        <div class="col-lg-5">
+          <h1 class="fw-bold">Corre como los campeones</h1>
+          <p class="text-secondary">Tecnología que impulsa tu siguiente récord.</p>
+          <a class="btn btn-primary btn-lg" href="#catalogo">Ver catálogo</a>
+        </div>
+
+
+        <div class="col-lg-7">
+          <div id="heroCarousel" class="carousel slide rounded-4 overflow-hidden" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+              <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1611080027147-a1a0b6e05168?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100 hero-img" alt="Velocity Run 05">
+                <div class="carousel-caption text-start">
+                  <h5>Velocity Run 05</h5>
+                  <p>$88.99</p>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1611080027147-a1a0b6e05168?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100 hero-img" alt="Velocity Gym 10">          
+            </div>
+
+              <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1578765724997-d5d11d934aaf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="d-block w-100 hero-img" alt="Edición Especial">
+                <div class="carousel-caption text-start">
+                <h5>Velocity Gym 02</h5>
+                <p>$86.99</p> 
+            </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- CATÁLOGO -->
+   <section id="catalogo" class="container py-5">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
+      <div>
+        <h2 class="fw-bold mb-1">Catálogo por estilos</h2>
+        <p class="text-secondary mb-0">Explora y añade al carrito en 1 clic.</p>
+      </div>
+      <a href="#testimonio" class="btn btn-outline-dark"> Ver testimonio </a>
+
+    </div>
+
+    <!-- TABS -->
+    <ul class="nav nav-pills gap-2 mb-4" id="catalogTabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tab-running" type="button" role="tab">
+          Running
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-entrenamiento" type="button" role="tab">
+          Entrenamiento
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-lifestyle" type="button" role="tab">
+          Lifestyle
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab-especial" type="button" role="tab">
+          Edición Especial
+        </button>
+      </li>
+    </ul>
+
+    <!-- TAB CONTENT -->
+    <div class="tab-content" id="catalogTabContent">
+
+      <!-- RUNNING -->
+      <div class="tab-pane fade show active" id="tab-running" role="tabpanel">
+        <div class="mt-2">
+        <h2 class="section-title">Running</h2>
+          <p class="text-secondary">Zapatillas ligeras para correr largas distancias.</p>
+
+          <div class="row g-3">
+            <!-- 10 cards running -->
+            <!-- 1 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Run 01">
+                </div>
+                <div class="card-body">
+                  <span class="badge text-bg-success mb-2">Nuevo</span>
+                  <h6 class="card-title mb-1">Velocity Run 01</h6>
+                  <div class="fw-semibold mb-2">$89.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Run 01">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 2 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1709258228137-19a8c193be39?q=80&w=811&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Run 02">
+                </div>
+                <div class="card-body">
+                  <span class="badge text-bg-warning mb-2">Más vendido</span>
+                  <h6 class="card-title mb-1">Velocity Run 02</h6>
+                  <div class="fw-semibold mb-2">$94.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Run 02">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 3 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?q=80&w=1025&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Run 03">
+                </div>
+                <div class="card-body">
+                  <span class="badge text-bg-danger mb-2">Descuento</span>
+                  <h6 class="card-title mb-1">Velocity Run 03</h6>
+                  <div class="fw-semibold mb-2">$79.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Run 03">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 4 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1637437757614-6491c8e915b5?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Run 04">
+                </div>
+                <div class="card-body">
+                  <h6 class="card-title mb-1">Velocity Run 04</h6>
+                  <div class="fw-semibold mb-2">$92.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Run 04">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 5 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1611080027147-a1a0b6e05168?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Run 05">
+                </div>
+                <div class="card-body">
+                  <h6 class="card-title mb-1">Velocity Run 05</h6>
+                  <div class="fw-semibold mb-2">$88.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Run 05">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 6 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?q=80&w=1025&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Run 06">
+                </div>
+                <div class="card-body">
+                  <span class="badge text-bg-success mb-2">Nuevo</span>
+                  <h6 class="card-title mb-1">Velocity Run 06</h6>
+                  <div class="fw-semibold mb-2">$91.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Run 06">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 7 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://plus.unsplash.com/premium_photo-1663100769321-9eb8fe5a8e6b?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Run 07">
+                </div>
+                <div class="card-body">
+                  <span class="badge text-bg-warning mb-2">Más vendido</span>
+                  <h6 class="card-title mb-1">Velocity Run 07</h6>
+                  <div class="fw-semibold mb-2">$95.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Run 07">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 8 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1582588678413-dbf45f4823e9?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Run 08">
+                </div>
+                <div class="card-body">
+                  <h6 class="card-title mb-1">Velocity Run 08</h6>
+                  <div class="fw-semibold mb-2">$90.49</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Run 08">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 9 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1525401919108-97462bd24fe4?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Run 09">
+                </div>
+                <div class="card-body">
+                  <span class="badge text-bg-danger mb-2">Descuento</span>
+                  <h6 class="card-title mb-1">Velocity Run 09</h6>
+                  <div class="fw-semibold mb-2">$77.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Run 09">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 10 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1746206673199-5b75dcec1018?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Run 10">
+                </div>
+                <div class="card-body">
+                  <h6 class="card-title mb-1">Velocity Run 10</h6>
+                  <div class="fw-semibold mb-2">$93.49</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Run 10">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- ENTRENAMIENTO -->
+      <div class="tab-pane fade" id="tab-entrenamiento" role="tabpanel">
+        <div class="mt-2">
+        <h2 class="section-title">Entrenamiento</h2>
+          <p class="text-secondary">Diseñadas para gimnasio y sesiones mixtas.</p>
+
+          <div class="row g-3">
+            <!-- 10 cards entrenamiento -->
+            <!-- 1 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1765914448113-ebf0ce8cb918?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Gym 01">
+                </div>
+                <div class="card-body">
+                  <span class="badge text-bg-warning mb-2">Más vendido</span>
+                  <h6 class="card-title mb-1">Velocity Gym 01</h6>
+                  <div class="fw-semibold mb-2">$84.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Gym 01">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 2 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1578765724997-d5d11d934aaf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Gym 02">
+                </div>
+                <div class="card-body">
+                  <h6 class="card-title mb-1">Velocity Gym 02</h6>
+                  <div class="fw-semibold mb-2">$86.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Gym 02">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 3 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1552226351-1ac7863af926?q=80&w=635&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Gym 03">
+                </div>
+                <div class="card-body">
+                  <span class="badge text-bg-danger mb-2">Descuento</span>
+                  <h6 class="card-title mb-1">Velocity Gym 03</h6>
+                  <div class="fw-semibold mb-2">$74.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Gym 03">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 4 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src=https://images.unsplash.com/photo-1765914448164-de1e22b7fa02?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Gym 04">
+                </div>
+                <div class="card-body">
+                  <h6 class="card-title mb-1">Velocity Gym 04</h6>
+                  <div class="fw-semibold mb-2">$89.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Gym 04">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 5 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1768647417374-5a31c61dc5d0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Gym 05">
+                </div>
+                <div class="card-body">
+                  <h6 class="card-title mb-1">Velocity Gym 05</h6>
+                  <div class="fw-semibold mb-2">$83.49</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Gym 05">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 6 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1768647417516-a58e45362709?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Gym 06">
+                </div>
+                <div class="card-body">
+                  <span class="badge text-bg-success mb-2">Nuevo</span>
+                  <h6 class="card-title mb-1">Velocity Gym 06</h6>
+                  <div class="fw-semibold mb-2">$88.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Gym 06">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 7 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1582049864843-b80ae123e9a0?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Gym 07">
+                </div>
+                <div class="card-body">
+                  <span class="badge text-bg-warning mb-2">Más vendido</span>
+                  <h6 class="card-title mb-1">Velocity Gym 07</h6>
+                  <div class="fw-semibold mb-2">$90.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Gym 07">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 8 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://picsum.photos/seed/gym8/600" class="card-img-top object-fit-cover" alt="Velocity Gym 08">
+                </div>
+                <div class="card-body">
+                  <h6 class="card-title mb-1">Velocity Gym 08</h6>
+                  <div class="fw-semibold mb-2">$86.49</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Gym 08">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 9 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1565122751170-4ba9657da1fa?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Gym 09">
+                </div>
+                <div class="card-body">
+                  <span class="badge text-bg-danger mb-2">Descuento</span>
+                  <h6 class="card-title mb-1">Velocity Gym 09</h6>
+                  <div class="fw-semibold mb-2">$74.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Gym 09">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+            <!-- 10 -->
+            <div class="col-6 col-md-4 col-xl-3">
+              <div class="card h-100 product-card">
+                <div class="ratio ratio-1x1">
+                  <img src="https://images.unsplash.com/photo-1653151539215-21d501088389?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Gym 10">
+                </div>
+                <div class="card-body">
+                  <h6 class="card-title mb-1">Velocity Gym 10</h6>
+                  <div class="fw-semibold mb-2">$92.99</div>
+                  <button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Gym 10">Añadir al Carrito</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- LIFESTYLE -->
+      <div class="tab-pane fade" id="tab-lifestyle" role="tabpanel">
+        <div class="mt-2">
+         <h2 class="section-title">Lifestyle</h2>
+          <p class="text-secondary">Estilo urbano con comodidad deportiva.</p>
+
+          <div class="row g-3">
+            <!-- 10 cards lifestyle -->
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1756707235708-01aa79b8bf51?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Street 01"></div><div class="card-body"><span class="badge text-bg-success mb-2">Nuevo</span><h6 class="card-title mb-1">Velocity Street 01</h6><div class="fw-semibold mb-2">$79.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Street 01">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1618153478389-b2ed8de18ed3?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Street 02"></div><div class="card-body"><span class="badge text-bg-warning mb-2">Más vendido</span><h6 class="card-title mb-1">Velocity Street 02</h6><div class="fw-semibold mb-2">$82.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Street 02">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1747679181924-c606d83f866d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Street 03"></div><div class="card-body"><span class="badge text-bg-danger mb-2">Descuento</span><h6 class="card-title mb-1">Velocity Street 03</h6><div class="fw-semibold mb-2">$69.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Street 03">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1698108223346-78ed45cca03b?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Street 04"></div><div class="card-body"><h6 class="card-title mb-1">Velocity Street 04</h6><div class="fw-semibold mb-2">$84.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Street 04">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1698108223349-b7294efd901e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Street 05"></div><div class="card-body"><h6 class="card-title mb-1">Velocity Street 05</h6><div class="fw-semibold mb-2">$81.49</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Street 05">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1746206751627-c9db5b5fa03e?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Street 06"></div><div class="card-body"><span class="badge text-bg-success mb-2">Nuevo</span><h6 class="card-title mb-1">Velocity Street 06</h6><div class="fw-semibold mb-2">$86.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Street 06">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1612942910539-9ff28b2e00d3?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Street 07"></div><div class="card-body"><span class="badge text-bg-warning mb-2">Más vendido</span><h6 class="card-title mb-1">Velocity Street 07</h6><div class="fw-semibold mb-2">$88.49</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Street 07">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1696954895465-4c9446409dea?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Street 08"></div><div class="card-body"><h6 class="card-title mb-1">Velocity Street 08</h6><div class="fw-semibold mb-2">$84.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Street 08">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1696954895463-343839741541?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Street 09"></div><div class="card-body"><span class="badge text-bg-danger mb-2">Descuento</span><h6 class="card-title mb-1">Velocity Street 09</h6><div class="fw-semibold mb-2">$69.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Street 09">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1710504992495-18ce5e26d9c9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Street 10"></div><div class="card-body"><h6 class="card-title mb-1">Velocity Street 10</h6><div class="fw-semibold mb-2">$89.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Street 10">Añadir al Carrito</button></div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EDICIÓN ESPECIAL -->
+      <div class="tab-pane fade" id="tab-especial" role="tabpanel">
+        <div class="mt-2" id="edicion-especial">
+          <h3 class="fw-bold">Edición Especial</h3>
+          <p class="text-secondary">Modelos limitados y colaboraciones.</p>
+
+          <div class="row g-3">
+            <!-- 10 cards especial -->
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1722489292298-d809c370aef5?q=80&w=751&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Special 01"></div><div class="card-body"><span class="badge text-bg-dark mb-2">Limitado</span><h6 class="card-title mb-1">Velocity Special 01</h6><div class="fw-semibold mb-2">$129.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Special 01">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1656085180791-0e634c8bd1e6?q=80&w=646&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Special 02"></div><div class="card-body"><span class="badge text-bg-dark mb-2">Limitado</span><h6 class="card-title mb-1">Velocity Special 02</h6><div class="fw-semibold mb-2">$139.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Special 02">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1722988739840-741f160d7a08?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D class="card-img-top object-fit-cover" alt="Velocity Special 03"></div><div class="card-body"><span class="badge text-bg-danger mb-2">Descuento</span><h6 class="card-title mb-1">Velocity Special 03</h6><div class="fw-semibold mb-2">$119.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Special 03">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1633303422361-5c47486b2a6b?q=80&w=692&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Special 04"></div><div class="card-body"><h6 class="card-title mb-1">Velocity Special 04</h6><div class="fw-semibold mb-2">$149.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Special 04">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1617603280856-0ecabba82e09?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Special 05"></div><div class="card-body"><span class="badge text-bg-dark mb-2">Limitado</span><h6 class="card-title mb-1">Velocity Special 05</h6><div class="fw-semibold mb-2">$139.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Special 05">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1631644181783-bb439cdb4fe9?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Special 06"></div><div class="card-body"><span class="badge text-bg-dark mb-2">Limitado</span><h6 class="card-title mb-1">Velocity Special 06</h6><div class="fw-semibold mb-2">$144.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Special 06">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1700152587587-4811cb979692?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Special 07"></div><div class="card-body"><span class="badge text-bg-warning mb-2">Más vendido</span><h6 class="card-title mb-1">Velocity Special 07</h6><div class="fw-semibold mb-2">$149.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Special 07">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1612202686023-7fa91082956c?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Special 08"></div><div class="card-body"><h6 class="card-title mb-1">Velocity Special 08</h6><div class="fw-semibold mb-2">$159.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Special 08">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1577982787983-e07c6730f2d3?q=80&w=948&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Special 09"></div><div class="card-body"><span class="badge text-bg-danger mb-2">Descuento</span><h6 class="card-title mb-1">Velocity Special 09</h6><div class="fw-semibold mb-2">$119.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Special 09">Añadir al Carrito</button></div></div></div>
+            <div class="col-6 col-md-4 col-xl-3"><div class="card h-100 product-card"><div class="ratio ratio-1x1"><img src="https://images.unsplash.com/photo-1613166945462-cc582838b56e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="card-img-top object-fit-cover" alt="Velocity Special 10"></div><div class="card-body"><h6 class="card-title mb-1">Velocity Special 10</h6><div class="fw-semibold mb-2">$169.99</div><button class="btn btn-primary w-100 add-to-cart" data-product="Velocity Special 10">Añadir al Carrito</button></div></div></div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TESTIMONIO -->
+<section id="testimonio" class="testimonial-section py-5">
+  <div class="container">
+
+    <!-- Testimonio 2 -->
+    <section id="testimonio" class="testimonial-section py-5">
+  <div class="container">
+
+    <div id="testimonioCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4500">
+
+      <!-- indicadores (los puntitos) -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#testimonioCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#testimonioCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#testimonioCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="glass p-4 p-md-5 rounded-4">
+            <div class="row align-items-center g-4">
+              <div class="col-md-8">
+                <h2 class="fw-bold mb-2">Camila Torres – Campeona Olímpica 800m</h2>
+                <p class="mb-3">
+                  “Desde que uso las Velocity X-Pro, siento que vuelo en cada zancada.
+                  Comodidad, ligereza y potencia en un solo paso.”
+                </p>
+                <a class="btn btn-light" href="#edicion-especial">Descubre la Edición Especial Velocity X-Pro</a>
+              </div>
+              <div class="col-md-4 text-md-end">
+                <img
+                  src="https://plus.unsplash.com/premium_photo-1683121413843-587ee4108e0c?q=80&w=420&auto=format&fit=crop"
+                  class="img-fluid rounded-4 shadow-sm"
+                  alt="Atleta corriendo">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="glass p-4 p-md-5 rounded-4">
+            <div class="row align-items-center g-4">
+              <div class="col-md-8">
+                <h2 class="fw-bold mb-2">Diego Mejía – Coach de Running</h2>
+                <p class="mb-3">“La amortiguación es perfecta para entrenos largos…”</p>
+                <a class="btn btn-light" href="#tab-running">Ver modelos Running</a>
+              </div>
+              <div class="col-md-4 text-md-end">
+                <img
+                  src="https://images.unsplash.com/photo-1542173840-8b47ae33a715?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                  class="img-fluid rounded-4 shadow-sm"
+                  alt="Coach running">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <div class="glass p-4 p-md-5 rounded-4">
+            <div class="row align-items-center g-4">
+              <div class="col-md-8">
+                <h2 class="fw-bold mb-2">Valeria Cruz – Entrenadora Funcional</h2>
+                <p class="mb-3">“En el gym se sienten estables, cómodas y con excelente agarre.”</p>
+                <a class="btn btn-light" href="#tab-entrenamiento">Ver modelos Entrenamiento</a>
+              </div>
+              <div class="col-md-4 text-md-end">
+                <img
+                  src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=420&auto=format&fit=crop"
+                  class="img-fluid rounded-4 shadow-sm"
+                  alt="Entrenamiento">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- flechas -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonioCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonioCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- COMUNIDAD -->
+  <section id="comunidad" class="container py-5">
+    <div class="p-4 p-md-5 bg-dark text-white rounded-4">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-2">Únete a los más de 10,000 corredores que confían en Velocity</h2>
+          <p class="text-white-50 mb-3">
+            Comunidad, rendimiento y estilo en cada paso.
+          </p>
+
+          <div class="d-flex gap-2 flex-wrap">
+            <a class="btn btn-outline-light" href="#">Instagram</a>
+            <a class="btn btn-outline-light" href="#">TikTok</a>
+            <a class="btn btn-outline-light" href="#">YouTube</a>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <h5 class="fw-semibold">Newsletter</h5>
+          <p class="text-white-50">
+            Recibe lanzamientos exclusivos y promociones de primera línea.
+          </p>
+
+          <form id="newsletterForm" class="row g-2">
+            <div class="col-md-8">
+              <input id="email" type="email" class="form-control form-control-lg"
+                     placeholder="tuemail@correo.com" required>
+            </div>
+            <div class="col-md-4 d-grid">
+              <button class="btn btn-primary btn-lg" type="submit">Suscribirme</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
